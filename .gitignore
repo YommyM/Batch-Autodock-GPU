@@ -1,0 +1,9 @@
+*
+!.gitignore
+!README.md
+!scripts/
+!scripts/**/
+!scripts/*.sh
+!scripts/*.slurm
+!scripts/**/*.sh
+!scripts/**/*.slurm
